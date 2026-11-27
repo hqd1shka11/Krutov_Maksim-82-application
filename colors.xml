@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_dark">#5902D7</color> <!-- Темно-фиолетовый для сплэша и кнопки выхода -->
+    <color name="purple_light">#D1C4E9</color> <!-- Светло-фиолетовый фон экранов -->
+    <color name="orange_yellow">#FFB300</color> <!-- Желто-оранжевые кнопки -->
+    <color name="cyan_teal">#1DE9B6</color> <!-- Бирюзовый для кнопки выхода и картинок -->
+</resources>

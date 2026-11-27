@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/purple_light">
+
+
+    <TextView
+        android:id="@+id/tvCurrentNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textSize="130sp"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif-thin"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="60dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnPlus"
+            android:layout_width="160dp"
+            android:layout_height="45dp"
+            android:background="@drawable/btn_yellow"
+            app:backgroundTint="@null"
+            android:text="+"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:fontFamily="sans-serif"
+            android:stateListAnimator="@null"
+            android:layout_marginBottom="12dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnMinus"
+            android:layout_width="160dp"
+            android:layout_height="45dp"
+            android:background="@drawable/btn_yellow"
+            app:backgroundTint="@null"
+            android:text="-"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:fontFamily="sans-serif"
+            android:stateListAnimator="@null"
+            android:layout_marginBottom="12dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnGetRandom"
+            android:layout_width="160dp"
+            android:layout_height="45dp"
+            android:background="@drawable/btn_yellow"
+            app:backgroundTint="@null"
+            android:text="Получить число"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:fontFamily="sans-serif"
+            android:stateListAnimator="@null"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

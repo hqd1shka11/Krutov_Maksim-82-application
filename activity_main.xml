@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/purple_light"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="40dp">
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnProfile"
+        android:layout_width="220dp"
+        android:layout_height="60dp"
+        android:background="@drawable/btn_yellow"
+        app:backgroundTint="@null"
+        android:text="Профиль"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:stateListAnimator="@null"
+        android:layout_marginBottom="16dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnMedia"
+        android:layout_width="220dp"
+        android:layout_height="60dp"
+        android:background="@drawable/btn_yellow"
+        app:backgroundTint="@null"
+        android:text="Медиа"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:stateListAnimator="@null"
+        android:layout_marginBottom="16dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnRandom"
+        android:layout_width="220dp"
+        android:layout_height="60dp"
+        android:background="@drawable/btn_yellow"
+        app:backgroundTint="@null"
+        android:text="Рандомное число"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:stateListAnimator="@null"
+        android:layout_marginBottom="80dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnExit"
+        android:layout_width="220dp"
+        android:layout_height="60dp"
+        android:background="@drawable/btn_exit"
+        app:backgroundTint="@null"
+        android:text="Выход"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:stateListAnimator="@null"/>
+
+</LinearLayout>
